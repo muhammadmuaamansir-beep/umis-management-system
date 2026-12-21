@@ -1,0 +1,8 @@
+{
+  "name": "UMIS - University Management Information System",
+  "description": "Muhammad Solution University Management Information System (UMIS) featuring biometric login, unique collision-free ID generation, full 100L-500L degree curriculums, and multi-role portals for Students, Lecturers, Deans, HODs, Bursary, and Administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
